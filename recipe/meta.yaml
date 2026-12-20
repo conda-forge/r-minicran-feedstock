@@ -3,7 +3,7 @@
 
 package:
   name: r-minicran
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6d038eb8804eeab903c2ed5e5ac81549a987788114dea3389f3dc19afe9dd5b1
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
